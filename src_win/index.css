@@ -1,0 +1,44 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Itim;
+}
+
+@font-face {
+    font-family: Itim;
+    src: url(/aset/ofont.ru_Itim.ttf);
+}
+
+body {
+    background-color: rgba(89, 68, 33, 1);
+    width: 916px;
+    height: 423px;
+}
+
+h2 {
+    color: white;
+    text-align: center;
+    padding-top: 19px;
+}
+
+input {
+    margin-top: 20px;
+    border: none;
+    border-radius: 25px;
+    background-color: rgba(196, 148, 92, 1);
+    width: 641px;
+    height: 63px;
+    margin-left: 15%;
+    font-size: 32px;
+}
+
+.Close {
+    background-color: rgba(236, 255, 121, 1);
+    width: 76px;
+    height: 73px;
+    padding-top: ;
+}
+
+.app {
+    display: flex;
+}

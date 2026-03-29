@@ -1,0 +1,63 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Itim;
+}
+
+@font-face {
+    font-family: Itim;
+    src: url(/aset/ofont.ru_Itim.ttf);
+}
+
+body {
+    background-color: rgba(196, 148, 92, 1);
+}
+
+.icon {
+    width: 221px;
+    height: 113px;
+    background-color: rgba(228, 186, 152, 1);
+    border-radius: 0 0 20px 0;
+    display: flex;
+}
+
+.icon img {
+    margin: auto;
+}
+
+.menu, nav {
+    width: auto;
+    height: 92px;
+    background-color: rgba(228, 186, 152, 1);
+    display: flex;  
+}
+
+.menu_1 {
+    display: flex;
+    gap: 0;
+    margin: auto;
+    gap: 26px;
+}
+
+.menu_1 button {
+    border:  none;
+    background-color: rgba(89, 68, 33, 1);
+    color: white;
+    border-radius: 25px;
+    width: auto;
+    padding-left: 55px;
+    padding-right: 55px;
+    height: 34px;
+    font-size: 20px;
+}
+
+.about_us {
+    margin-left: 101px;
+    margin-right: 101px;
+    background-color: rgba(89, 68, 33, 1);
+    border-radius: 25px;
+    padding: 35px;
+    color: white;
+    margin-top: 73px;
+    font-size: 28px;
+}

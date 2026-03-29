@@ -1,0 +1,194 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Itim;
+}
+
+@font-face {
+    font-family: Itim;
+    src: url(/aset/ofont.ru_Itim.ttf);
+}
+
+body {
+    background-color: rgba(196, 148, 92, 1);
+}
+
+.icon {
+    width: 221px;
+    height: 113px;
+    background-color: rgba(228, 186, 152, 1);
+    border-radius: 0 0 20px 0;
+    display: flex;
+}
+
+.icon img {
+    margin: auto;
+}
+
+.menu, nav {
+    width: auto;
+    height: 92px;
+    background-color: rgba(228, 186, 152, 1);
+    display: flex;  
+}
+
+.menu_1 {
+    display: flex;
+    gap: 0;
+    margin: auto;
+    gap: 26px;
+}
+
+.menu_1 button {
+    border:  none;
+    background-color: rgba(89, 68, 33, 1);
+    color: white;
+    border-radius: 25px;
+    width: auto;
+    padding-left: 55px;
+    padding-right: 55px;
+    height: 34px;
+    font-size: 20px;
+}
+
+.app {
+    display: flex;
+}
+
+.statics_1 {
+    background-color:rgba(228, 186, 152, 1) ;
+    width: 162px;
+    height: 464px;
+    margin-top: 50px;
+    margin-left: 30px;
+    border-radius: 25px;
+    text-align: center;
+}   
+
+.statics_1 div{
+    font-size: 46px;
+    background-color: rgba(236, 255, 121, 1);
+    width: 67px;
+    height: 62px;
+    border-radius: 0 0 25px 25px;
+    margin: 118px auto;
+}
+
+.statics_1 div a {
+    text-decoration: none;
+    color: black;
+    height: 30px;
+}
+
+.statics_1 div p {
+    height: 30px;
+}
+
+.text_statics {
+    font-size: 16px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.n_statics {
+    font-size: 64px;
+}
+
+.Tasks {
+    display: flex;
+    margin-left:auto;
+    margin-top: 50px;
+}
+
+.Tasks_1 {
+    display: flex;
+}
+
+.INV_On_V {
+    font-size: 32px;
+}
+
+.date {
+    width: 259px;
+    height: 259px;
+    background-color: rgba(228, 186, 152, 1);
+    border-radius: 25px 0 0 25px;
+}
+
+.date h2 {
+    text-align: center;
+    padding-top: 50px;
+    font-size: 128px;
+    color:rgba(236, 255, 121, 1) ;
+}
+
+.date p {
+    text-align: center;
+    font-size: 24px;
+    color: rgba(89, 68, 33, 1);
+}
+
+.Tasks_z {
+    background-color: rgba(228, 186, 152, 1);
+    height: 345px;
+    border-radius: 0 0 0 25px;
+}
+
+.Tasks_z h5 {
+    font-size: 40px;
+    color: rgba(89, 68, 33, 1);
+}
+
+.Task {
+    display: flex;
+    height: 57px;
+    justify-content: end;
+    background-color: rgba(89, 68, 33, 1);
+    width: 1100px;
+    margin-left: 28px;
+    margin-top: 15px;
+    border-radius: 25px 0 0 25px;
+    padding-left: 27px;
+}
+
+.Task img {
+   justify-content: left;
+   width: 34px;
+   height: 34px;
+   margin-right: auto;
+   margin-top: auto;
+   margin-bottom: auto;
+}
+
+.Task p {
+    color: white;
+    margin-top: auto;
+    margin-bottom: auto;
+    margin-right: auto;
+}
+
+.marker {
+    width: 39px;
+    height: 40px;
+    border-radius: 25px 0 0 25px;
+    margin-top: auto;
+    margin-bottom: auto;
+
+}
+
+.marker_1 {
+    background-color: red;
+}
+
+.marker_2 {
+    background-color: rgba(59, 255, 0, 1);
+}
+
+.marker_3 {
+    background-color: blue;
+}
+
+.icon_task {
+    text-align: center;
+    padding-top: 26px;
+}

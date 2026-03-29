@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Itim;
+}
+
+@font-face {
+    font-family: Itim;
+    src: url(/aset/ofont.ru_Itim.ttf);
+}
+
+body {
+    background-color: rgba(196, 148, 92, 1);
+}
+
+.icon {
+    width: 221px;
+    height: 113px;
+    background-color: rgba(228, 186, 152, 1);
+    border-radius: 0 0 20px 0;
+    display: flex;
+}
+
+.icon img {
+    margin: auto;
+}
+
+.menu, nav {
+    width: auto;
+    height: 92px;
+    background-color: rgba(228, 186, 152, 1);
+    display: flex;  
+}
+
+.menu_1 {
+    display: flex;
+    gap: 0;
+    margin: auto;
+    gap: 26px;
+}
+
+.menu_1 button {
+    border:  none;
+    background-color: rgba(89, 68, 33, 1);
+    color: white;
+    border-radius: 25px;
+    width: auto;
+    padding-left: 55px;
+    padding-right: 55px;
+    height: 34px;
+    font-size: 20px;
+}
+
+.name_Month {
+    background-color:rgba(89, 68, 33, 1) ;
+    width: auto;
+    height: 58px;
+    color: white;
+    text-align: center;
+    margin-top: 126px;
+    margin-left: 50px;
+    margin-right: 50px;
+    border-radius: 25px;
+}
+
+.name_Month h2 {
+    margin: auto;
+}
+
+.date {
+    width: 100px;
+    height: 50px;
+    background-color: rgba(89, 68, 33, 1);
+    text-align: center;
+    color: white;
+    border-radius: 15px;
+}
+
+.Calendar {
+    width: 860px;
+    margin: 0 auto;
+    display: grid;
+    gap: 23.79px;
+    height: 268px;
+    grid-template-columns: 100px 100px 100px 100px 100px 100px 100px;
+    padding-top: 34px;
+    font-size: 32px;
+}
